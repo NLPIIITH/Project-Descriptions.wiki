@@ -1,6 +1,6 @@
-**Goal**: Given a query/statement to system a response should be generated.
+**Goal** : Given a query/statement to system a response should be generated.
 
-**Methods/Variants**: Statistical MT Approach, Encoder-Decoder Approach, Classification of appropriate response given a query.
+**Methods/Variants** : Statistical MT Approach, Encoder-Decoder Approach, Classification of appropriate response given a query.
 
 #### Baselines:
 * **Statistical MT Baseline** :
