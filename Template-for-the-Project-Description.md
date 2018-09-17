@@ -6,4 +6,8 @@ A Project Description must contain these things.
 4. Steps Forward - From the Baseline, what is the direction a project can take ?
 5. Datasets & Other Resources.
 
+
 See : 
+* [[Example] English-to-Simple-Wiki](https://github.com/NLPIIITH/Project-Descriptions/wiki/%5BExample%5D-English-to-Simple-Wiki)
+
+* [[Example] Reading-Comprehension](https://github.com/NLPIIITH/Project-Descriptions/wiki/%5BExample%5D-Reading-Comprehension)
