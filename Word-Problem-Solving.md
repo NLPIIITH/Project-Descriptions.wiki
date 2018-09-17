@@ -1,4 +1,5 @@
 **Goal** : Given a arithmetic word problem solve it.
+
 **Methods/Variants** : classification in schema's (http://ltrc.iiit.ac.in/icon2015/icon2015_proceedings/PDF/30_rp.pdf), Learning To Use Formulas To Solve Simple Arithmetic Problems (http://www.aclweb.org/anthology/P16-1202) , neural network
 
 #### Baselines:
