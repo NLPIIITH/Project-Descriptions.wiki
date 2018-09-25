@@ -1,21 +1,23 @@
 Each project has details of goal, MVP, resources, teams assigned and the TA contact details. Please contact your assigned TA for more details or any queries.
 
 Project List:
- - [Aspect Extraction]()[Harsha]
- - [Capturing Discriminative Features]()[Karthik, Sriharsh]
- - [Characted Identification in Multi Party Dialogues]()[Saumitra]
- - [CQA duplicate detection]()[Poojitha]
- - []()[]
- - []()[]
- - []()[]
- - []()[]
- - []()[]
- - []()[]
- - []()[]
- - []()[]
- - [Extractive Summarization](https://github.com/NLPIIITH/Project-Descriptions/wiki/Extractive-Summarisation)
-   (Poojitha, Sriharsh)
- - [Relation Classification]()
-   (Karthik, Sriharsh)
- - 
-
+ - [Aspect Extraction]() : [Harsha]
+ - [Capturing Discriminative Features]() : [Karthik, Sriharsh]
+ - [Characted Identification in Multi Party Dialogues]() : [Saumitra]
+ - [CQA duplicate detection]() : [Poojitha]
+ - [Detecting Homographic Puns]() : [Harsha]
+ - [Emoji Prediction]() : [Karthik]
+ - [End to end Dialog Generation system]() : [Saumitra]
+ - [Extractive Summarisation](https://github.com/NLPIIITH/Project-Descriptions/wiki/Extractive-Summarisation) : [Poojitha, Sriharsh]
+ - [Generating FactoidQs from wikipedia]() : [Poojitha]
+ - [Hybrid MT]() : [Suhan]
+ - [Joint modelling of POS and chunking]() : [Suhan]
+ - [Language Identification of code mixed data]() : [Suhan]
+ - [Named entity recognition]() : [Suhan]
+ - [Paraphrase Detection on Twitter]() : [Karthik]
+ - [Reading comprehension]() : [Poojitha]
+ - [Relation Classification/Extraction]() : [Karthik, Sriharsh]
+ - [Sentiment analysis on social media data]() : [Harsha, Sriharsh]
+ - [Text Simplification]() : [Saumitra]
+ - [Word embedding projection]() : [Harsha]
+ - [Word Problem Solving]() : [Saumitra]
