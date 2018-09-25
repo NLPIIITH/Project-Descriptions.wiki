@@ -1,3 +1,5 @@
+### For Students:
+
 Each project has details of goal, MVP, resources, teams assigned and the TA contact details. Please contact your assigned TA for more details or any queries.
 
 Project List:
@@ -21,6 +23,8 @@ Project List:
  - [Text Simplification]() : [Saumitra]
  - [Word embedding projection]() : [Harsha]
  - [Word Problem Solving]() : [Saumitra, Rachna]
+
+***
 
 #### For TAs:
 Please refer to Ganesh's [template](https://github.com/NLPIIITH/Project-Descriptions/wiki/Template-for-the-Project-Description) for your project description, and his [example](https://github.com/NLPIIITH/Project-Descriptions/wiki/%5BExample%5D-English-to-Simple-Wiki) project.
