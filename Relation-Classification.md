@@ -1,18 +1,27 @@
 ## Goal
-Given scientific documents annotated for entities, classify the relations between these entities into one of the six categories provided.
+Given scientific documents annotated with entities, classify the relations between these entities into one of the six categories provided: 
+ - `USAGE` Methods, tasks, and data are linked by usage relations.
+ - `RESULT` An entity affects or yields a result.
+ - `MODEL` An entity is a analytic characteristic or abstract model of another entity.
+ - `PART WHOLE` Entities are in a part-whole relationship.
+ - `TOPIC` This category relates a scientific work with its topic.
+ - `COMPARISON` An entity is compared to another entity.
 
-### Variants:  Dependency Trees, Word Embeddings
+Read the proceedings of SemEval 2018 for Task-7 for more details.
+
+### Variants:  We have two approaches to capture the semantics of the entities for this problem. One, using Dependency Trees, the other using Word Embeddings.
 
 ## Baseline
+First issue - how do you choose which entities to compare, to start off with? After that:
 #### Dependency Trees
-Dependency tree based features, with Naive Bayes on top.
+Build dependency trees for the documents, extract relevant features, and then implement a Naive Bayes classifier on these features to classify the relations into one of the six categories. 
 #### Word Embedding
-Train embeddings on scientific corpus, and then build a multi-layer perceptron on entity embeddings.  
+Train word embeddings on a scientific corpus at first, and then use this model to extract word vectors for the relevant entities. Then build a multi-layer perceptron on these entity vectors to classify into the given classes.  
 
 ## Further Approaches
-1) Use other classifiers
-2) 1 improves 2, and vice versa
+What other classfiers can we use to improve our F1-scores? Also, we can combine both the approaches, and see if it improves results.
 
 ## Dataset and Resources
 1) https://lipn.univ-paris13.fr/~gabor/semeval2018task7/
-2) 
+2) https://competitions.codalab.org/competitions/17422
+3) http://www.aclweb.org/anthology/S18-1111
