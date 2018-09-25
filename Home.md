@@ -1,1 +1,30 @@
-Welcome to the Project-Descriptions wiki!
+### For Students:
+
+Each project has details of goal, MVP, resources, teams assigned and the TA contact details. Please contact your assigned TA for more details or any queries.
+
+Project List:
+ - [Aspect Extraction]() : [Harsha, Rachna]
+ - [Capturing Discriminative Features](https://github.com/NLPIIITH/Project-Descriptions/wiki/Capturing-Discriminative-Features) : [Karthik, Sriharsh]
+ - [Characted Identification in Multi Party Dialogues](https://github.com/NLPIIITH/Project-Descriptions/wiki/Character-Identification-on-Multiparty-Dialogues) : [Saumitra]
+ - [CQA duplicate detection]() : [Poojitha]
+ - [Detecting Homographic Puns]() : [Harsha]
+ - [Emoji Prediction](https://github.com/NLPIIITH/Project-Descriptions/wiki/Emoji-Prediction) : [Karthik]
+ - [End to end Dialog Generation system](https://github.com/NLPIIITH/Project-Descriptions/wiki/End-to-End-Dialog-Generation-System) : [Saumitra, Sriharsh]
+ - [Extractive Summarisation](https://github.com/NLPIIITH/Project-Descriptions/wiki/Extractive-Summarisation) : [Poojitha, Sriharsh]
+ - [Generating FactoidQs from wikipedia]() : [Poojitha]
+ - [Hybrid MT]() : [Suhan, Vighnesh]
+ - [Joint modelling of POS and chunking]() : [Suhan]
+ - [Language Identification of code mixed data]() : [Suhan, Rachna]
+ - [Named entity recognition]() : [Suhan]
+ - [Paraphrase Detection on Twitter](https://github.com/NLPIIITH/Project-Descriptions/wiki/Paraphrase-Detection-on-Twitter) : [Karthik]
+ - [Reading comprehension](https://github.com/NLPIIITH/Project-Descriptions/wiki/Reading-Comprehension) : [Poojitha, Rachna]
+ - [Relation Classification/Extraction](https://github.com/NLPIIITH/Project-Descriptions/wiki/Relation-Classification) : [Karthik, Sriharsh]
+ - [Sentiment analysis on social media data]() : [Harsha, Sriharsh]
+ - [Text Simplification]() : [Saumitra]
+ - [Word embedding projection]() : [Harsha]
+ - [Word Problem Solving](https://github.com/NLPIIITH/Project-Descriptions/wiki/Word-Problem-Solving) : [Saumitra, Rachna]
+
+***
+
+#### For TAs:
+Please refer to Ganesh's [template](https://github.com/NLPIIITH/Project-Descriptions/wiki/Template-for-the-Project-Description) for your project description, and his [example](https://github.com/NLPIIITH/Project-Descriptions/wiki/%5BExample%5D-English-to-Simple-Wiki) project.
