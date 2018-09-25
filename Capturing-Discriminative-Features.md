@@ -1,5 +1,9 @@
 ## Goal: 
-Given a pair of words and an attribute, determine if the attribute is a discriminative feature wrt the pair of words.
+Given a pair of words and an attribute, determine if the attribute is a discriminative feature for the given pair of words. For example, given the word pair of apple and banana, is the word red a discriminative attribute?
+
+`(apple, banana, red)` -->> `1`
+`(apple, banana, square)` -->> `0`
+
 ### Variants: 
 Naive Bayes, Logistic Regression
 
