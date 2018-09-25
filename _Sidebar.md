@@ -12,7 +12,7 @@
  - [Joint modelling of POS and chunking]()
  - [Language Identification of code mixed data]()
  - [Named entity recognition]()
- - [Paraphrase Detection on Twitter]()
+ - [Paraphrase Detection on Twitter](https://github.com/NLPIIITH/Project-Descriptions/wiki/Paraphrase-Detection-on-Twitter)
  - [Reading comprehension](https://github.com/NLPIIITH/Project-Descriptions/wiki/Reading-Comprehension)
  - [Relation Classification](https://github.com/NLPIIITH/Project-Descriptions/wiki/Relation-Classification)
  - [Sentiment analysis on social media data]()
