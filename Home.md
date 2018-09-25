@@ -15,9 +15,12 @@ Project List:
  - [Language Identification of code mixed data]() : [Suhan, Rachna]
  - [Named entity recognition]() : [Suhan]
  - [Paraphrase Detection on Twitter]() : [Karthik]
- - [Reading comprehension]() : [Poojitha, Rachna]
+ - [Reading comprehension](https://github.com/NLPIIITH/Project-Descriptions/wiki/Reading-Comprehension) : [Poojitha, Rachna]
  - [Relation Classification/Extraction]() : [Karthik, Sriharsh]
  - [Sentiment analysis on social media data]() : [Harsha, Sriharsh]
  - [Text Simplification]() : [Saumitra]
  - [Word embedding projection]() : [Harsha]
  - [Word Problem Solving]() : [Saumitra, Rachna]
+
+#### For TAs:
+Please refer to Ganesh's [template](https://github.com/NLPIIITH/Project-Descriptions/wiki/Template-for-the-Project-Description) for your project description, and his [example](https://github.com/NLPIIITH/Project-Descriptions/wiki/%5BExample%5D-English-to-Simple-Wiki) project.
