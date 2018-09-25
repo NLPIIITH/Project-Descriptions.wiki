@@ -22,6 +22,10 @@ Implement a logistic regression model on embeddings of the words/attribute, and 
 The obvious improvement is to implement other classifiers and see if they make a difference. We could try using SVM, Max Entropy Classfiers, neutral nets, and so on. Can you think of other ways to improve the system?
 
 ## Resources and Datasets
+1) http://aclweb.org/anthology/S18-1117
+2) https://github.com/dpaperno/DiscriminAtt
+3) https://competitions.codalab.org/competitions/17326#results
+
 [^1]: http://aclweb.org/anthology/S18-1117
 [^2]: https://github.com/dpaperno/DiscriminAtt
 [^3]: https://competitions.codalab.org/competitions/17326#results
