@@ -12,7 +12,7 @@ Project List:
  - [End to end Dialog Generation system](https://github.com/NLPIIITH/Project-Descriptions/wiki/End-to-End-Dialog-Generation-System) : [Saumitra, Sriharsh]
  - [Extractive Summarisation](https://github.com/NLPIIITH/Project-Descriptions/wiki/Extractive-Summarisation) : [Poojitha, Sriharsh]
  - [Generating FactoidQs from wikipedia]() : [Poojitha]
- - [Hybrid MT]() : [Suhan]
+ - [Hybrid MT]() : [Suhan, Vighnesh]
  - [Joint modelling of POS and chunking]() : [Suhan]
  - [Language Identification of code mixed data]() : [Suhan, Rachna]
  - [Named entity recognition]() : [Suhan]
