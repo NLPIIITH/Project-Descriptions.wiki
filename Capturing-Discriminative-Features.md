@@ -18,3 +18,8 @@ Find cosine similarities between embeddings of the words wrt the attribute. Dete
 2) Max entropy classfier
 3) NNs
 Other classifiers.
+
+## Resources and Datasets
+1) http://aclweb.org/anthology/S18-1117
+2) https://github.com/dpaperno/DiscriminAtt
+3) https://competitions.codalab.org/competitions/17326
