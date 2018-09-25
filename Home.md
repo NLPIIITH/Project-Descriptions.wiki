@@ -4,12 +4,12 @@ Each project has details of goal, MVP, resources, teams assigned and the TA cont
 
 Project List:
  - [Aspect Extraction]() : [Harsha, Rachna]
- - [Capturing Discriminative Features]() : [Karthik, Sriharsh]
- - [Characted Identification in Multi Party Dialogues]() : [Saumitra]
+ - [Capturing Discriminative Features](https://github.com/NLPIIITH/Project-Descriptions/wiki/Capturing-Discriminative-Features) : [Karthik, Sriharsh]
+ - [Characted Identification in Multi Party Dialogues](https://github.com/NLPIIITH/Project-Descriptions/wiki/Character-Identification-on-Multiparty-Dialogues) : [Saumitra]
  - [CQA duplicate detection]() : [Poojitha]
  - [Detecting Homographic Puns]() : [Harsha]
  - [Emoji Prediction]() : [Karthik]
- - [End to end Dialog Generation system]() : [Saumitra]
+ - [End to end Dialog Generation system](https://github.com/NLPIIITH/Project-Descriptions/wiki/End-to-End-Dialog-Generation-System) : [Saumitra, Sriharsh]
  - [Extractive Summarisation](https://github.com/NLPIIITH/Project-Descriptions/wiki/Extractive-Summarisation) : [Poojitha, Sriharsh]
  - [Generating FactoidQs from wikipedia]() : [Poojitha]
  - [Hybrid MT]() : [Suhan]
@@ -18,11 +18,11 @@ Project List:
  - [Named entity recognition]() : [Suhan]
  - [Paraphrase Detection on Twitter]() : [Karthik]
  - [Reading comprehension](https://github.com/NLPIIITH/Project-Descriptions/wiki/Reading-Comprehension) : [Poojitha, Rachna]
- - [Relation Classification/Extraction]() : [Karthik, Sriharsh]
+ - [Relation Classification/Extraction](https://github.com/NLPIIITH/Project-Descriptions/wiki/Relation-Classification) : [Karthik, Sriharsh]
  - [Sentiment analysis on social media data]() : [Harsha, Sriharsh]
  - [Text Simplification]() : [Saumitra]
  - [Word embedding projection]() : [Harsha]
- - [Word Problem Solving]() : [Saumitra, Rachna]
+ - [Word Problem Solving](https://github.com/NLPIIITH/Project-Descriptions/wiki/Word-Problem-Solving) : [Saumitra, Rachna]
 
 ***
 
