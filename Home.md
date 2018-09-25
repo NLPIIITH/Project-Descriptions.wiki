@@ -1,7 +1,7 @@
 Each project has details of goal, MVP, resources, teams assigned and the TA contact details. Please contact your assigned TA for more details or any queries.
 
 Project List:
- - [Aspect Extraction]() : [Harsha]
+ - [Aspect Extraction]() : [Harsha, Rachna]
  - [Capturing Discriminative Features]() : [Karthik, Sriharsh]
  - [Characted Identification in Multi Party Dialogues]() : [Saumitra]
  - [CQA duplicate detection]() : [Poojitha]
@@ -12,12 +12,12 @@ Project List:
  - [Generating FactoidQs from wikipedia]() : [Poojitha]
  - [Hybrid MT]() : [Suhan]
  - [Joint modelling of POS and chunking]() : [Suhan]
- - [Language Identification of code mixed data]() : [Suhan]
+ - [Language Identification of code mixed data]() : [Suhan, Rachna]
  - [Named entity recognition]() : [Suhan]
  - [Paraphrase Detection on Twitter]() : [Karthik]
- - [Reading comprehension]() : [Poojitha]
+ - [Reading comprehension]() : [Poojitha, Rachna]
  - [Relation Classification/Extraction]() : [Karthik, Sriharsh]
  - [Sentiment analysis on social media data]() : [Harsha, Sriharsh]
  - [Text Simplification]() : [Saumitra]
  - [Word embedding projection]() : [Harsha]
- - [Word Problem Solving]() : [Saumitra]
+ - [Word Problem Solving]() : [Saumitra, Rachna]
