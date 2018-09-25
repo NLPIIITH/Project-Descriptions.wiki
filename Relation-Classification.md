@@ -9,7 +9,8 @@ Given scientific documents annotated with entities, classify the relations betwe
 
 Read the proceedings of SemEval 2018 for Task-7 for more details.
 
-### Variants:  We have two approaches to capture the semantics of the entities for this problem. One, using Dependency Trees, the other using Word Embeddings.
+### Variants:  
+We have two approaches to capture the semantics of the entities for this problem. One, using Dependency Trees, the other using Word Embeddings.
 
 ## Baseline
 First issue - how do you choose which entities to compare, to start off with? After that:
