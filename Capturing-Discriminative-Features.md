@@ -1,6 +1,7 @@
 ## Goal: 
 Given a pair of words and an attribute, determine if the attribute is a discriminative feature wrt the pair of words.
-## Variants: Naive Bayes, Logistic Regression
+### Variants: 
+Naive Bayes, Logistic Regression
 
 ## Baseline:
 #### Naive Bayes
