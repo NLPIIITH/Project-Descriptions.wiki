@@ -16,7 +16,7 @@ Project List:
  - [Joint modelling of POS and chunking]() : [Suhan]
  - [Language Identification of code mixed data]() : [Suhan, Rachna]
  - [Named entity recognition]() : [Suhan]
- - [Paraphrase Detection on Twitter]() : [Karthik]
+ - [Paraphrase Detection on Twitter](https://github.com/NLPIIITH/Project-Descriptions/wiki/Paraphrase-Detection-on-Twitter) : [Karthik]
  - [Reading comprehension](https://github.com/NLPIIITH/Project-Descriptions/wiki/Reading-Comprehension) : [Poojitha, Rachna]
  - [Relation Classification/Extraction](https://github.com/NLPIIITH/Project-Descriptions/wiki/Relation-Classification) : [Karthik, Sriharsh]
  - [Sentiment analysis on social media data]() : [Harsha, Sriharsh]
