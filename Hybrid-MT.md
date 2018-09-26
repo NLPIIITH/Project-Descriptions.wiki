@@ -1,4 +1,5 @@
-# Goal: To incorporate the benefits of multiple MT systems into one, so as to improve upon the performances of the individual baseline systems.
+# Goal: 
+To incorporate the benefits of multiple MT systems into one, so as to improve upon the performances of the individual baseline systems.
 
 # Variants:
 1. HMM
