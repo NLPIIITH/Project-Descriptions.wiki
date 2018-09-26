@@ -16,6 +16,6 @@
  - [Reading comprehension](https://github.com/NLPIIITH/Project-Descriptions/wiki/Reading-Comprehension)
  - [Relation Classification](https://github.com/NLPIIITH/Project-Descriptions/wiki/Relation-Classification)
  - [Sentiment analysis on social media data]()
- - [Text Simplification]()
+ - [Text Simplification](https://github.com/NLPIIITH/Project-Descriptions/wiki/[Example]-English-to-Simple-Wiki)
  - [Word embedding projection]()
  - [Word Problem Solving](https://github.com/NLPIIITH/Project-Descriptions/wiki/Word-Problem-Solving)
