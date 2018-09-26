@@ -3,7 +3,7 @@
 Each project has details of goal, MVP, resources, teams assigned and the TA contact details. Please contact your assigned TA for more details or any queries.
 
 Project List:
- - [Aspect Extraction]() : [Harsha, Rachna]
+ - [Aspect Extraction](https://github.com/NLPIIITH/Project-Descriptions/wiki/Aspect-Extraction) : [Harsha, Rachna]
  - [Capturing Discriminative Features](https://github.com/NLPIIITH/Project-Descriptions/wiki/Capturing-Discriminative-Features) : [Karthik, Sriharsh]
  - [Characted Identification in Multi Party Dialogues](https://github.com/NLPIIITH/Project-Descriptions/wiki/Character-Identification-on-Multiparty-Dialogues) : [Saumitra]
  - [CQA duplicate detection]() : [Poojitha]
