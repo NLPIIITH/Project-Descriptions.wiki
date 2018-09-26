@@ -15,7 +15,7 @@ We have two approaches to capture the semantics of the entities for this problem
 ## Baseline
 First issue - how do you choose which entities to compare, to start off with? After that:
 #### Dependency Trees
-Build dependency trees for the documents, extract relevant features, and then implement a Naive Bayes classifier on these features to classify the relations into one of the six categories. 
+Build dependency trees for the documents, extract relevant features, and then implement a Naive Bayes classifier on these features to classify the relations into one of the six categories. You have the option of using resources like FrameNet for this baseline.
 #### Word Embedding
 Train word embeddings on a scientific corpus at first, and then use this model to extract word vectors for the relevant entities. Then build a multi-layer perceptron on these entity vectors to classify into the given classes.  
 
