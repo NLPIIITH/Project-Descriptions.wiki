@@ -1,13 +1,13 @@
-# Goal: 
+## Goal: 
 To incorporate the benefits of multiple MT systems into one, so as to improve upon the performances of the individual baseline systems.
 
-# Variants:
+## Variants:
 1. HMM
 2. Attention-based models
 
-# Approach 1 (HMM): 
+## Approach 1 (HMM): 
 
-## MVP:
+### MVP:
 
 * For a given bilingual corpus, train a translation system using Moses (or any online PBSMT API will do too, in case Moses is hard to set up). 
 * Translate the test corpus, and run BLEU  to score the translation. 
@@ -18,28 +18,28 @@ To incorporate the benefits of multiple MT systems into one, so as to improve up
 * Again, run BLEU to score this newly created mixed set of translations. 
 * Observe improvements in BLEU scores, if any.
 
-## Steps Forward:
+### Steps Forward:
 
 * For each translated sentence of the test corpus (using both PBSMT and NMT), use both as observation sequences, and train a HMM model that predicts the hidden sequence. (Here, the hidden sequence implies a final sentence, which captures the best of both the translations.)
 * Observe improvements in BLEU scores on the set of final sentences, if any. 
 
-# Approach 2 (Attention-based models): 
+## Approach 2 (Attention-based models): 
 
-## MVP: 
+### MVP: 
 
 * For a given bilingual corpus, train a translation system using Moses (or any online PBSMT API will do too, in case Moses is hard to set up). 
 * Translate the test corpus, and run BLEU  to score the translation. 
 * Use a Deep Learning Framework (pytorch or keras probably) to code up an attention model. Train this model on the bilingual corpus, and run it on the test corpus. Again, run BLEU  to score the translation. 
 * Compare both scores obtained. 
 
-## Steps Forward:
+### Steps Forward:
 
 * Implement the Neural System Combination for Machine Translation paper (https://arxiv.org/pdf/1704.06393.pdf)
 * Essentially, feed the pre-translations (already obtained in the above steps) of both systems as inputs, and run an attention on each to obtain 2 context vectors. Now, run another attention on these 2 context vectors, to obtain a final context vector, which then goes through the conventional decoding step. This model outputs a final sentence, which captures the best of both the translations. 
 * Train this model, and run it on the outputs obtained previously. Again, run BLEU  to score the new translations.
 * Observe improvements in BLEU scores, if any. 
 
-# Datasets & Resources:
+## Datasets & Resources:
  
 * SMT Readings:
 1. PBSMT slides: http://www.ims.uni-stuttgart.de/institut/mitarbeiter/schmid/SNLP/SMT1.pdf
