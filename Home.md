@@ -16,12 +16,12 @@ Project List:
  - [Joint modelling of POS and chunking](https://github.com/NLPIIITH/Project-Descriptions/wiki/Joint-Modeling-POS-Chunk) : [Suhan]
  - [Language Identification of code mixed data](https://github.com/NLPIIITH/Project-Descriptions/wiki/Language-Identification-of-code-mixed-data) : [Suhan, Rachna]
  - [Named entity recognition](https://github.com/NLPIIITH/Project-Descriptions/wiki/Named-Entity-Recognition) : [Suhan]
- - [Paraphrase Detection on Twitter](https://github.com/NLPIIITH/Project-Descriptions/wiki/Paraphrase-Detection-on-Twitter) : [Karthik]
+ - [Paraphrase Detection on Twitter](https://github.com/NLPIIITH/Project-Descriptions/wiki/Paraphrase-Detection-on-Twitter) : [Karthik, Vighnesh]
  - [Reading comprehension](https://github.com/NLPIIITH/Project-Descriptions/wiki/Reading-Comprehension) : [Poojitha, Rachna]
  - [Relation Classification/Extraction](https://github.com/NLPIIITH/Project-Descriptions/wiki/Relation-Classification) : [Karthik, Sriharsh]
  - [Sentiment analysis on social media data]() : [Harsha, Sriharsh]
- - [Text Simplification]() : [Saumitra]
- - [Word embedding projection]() : [Harsha]
+ - [Text Simplification]() : [Saumitra, Vighnesh]
+ - [Word embedding projection]() : [Harsha, Vighnesh]
  - [Word Problem Solving](https://github.com/NLPIIITH/Project-Descriptions/wiki/Word-Problem-Solving) : [Saumitra, Rachna]
 
 ***
