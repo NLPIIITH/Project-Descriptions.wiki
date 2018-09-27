@@ -19,7 +19,7 @@ Project List:
  - [Paraphrase Detection on Twitter](https://github.com/NLPIIITH/Project-Descriptions/wiki/Paraphrase-Detection-on-Twitter) : [Karthik, Vighnesh]
  - [Reading comprehension](https://github.com/NLPIIITH/Project-Descriptions/wiki/Reading-Comprehension) : [Poojitha, Rachna]
  - [Relation Classification/Extraction](https://github.com/NLPIIITH/Project-Descriptions/wiki/Relation-Classification) : [Karthik, Sriharsh]
- - [Sentiment analysis on social media data]() : [Harsha, Sriharsh]
+ - [Sentiment analysis on social media data](https://github.com/NLPIIITH/Project-Descriptions/wiki/Sentiment-Analysis-on-Social-Media-Data) : [Harsha, Sriharsh]
  - [Text Simplification](https://github.com/NLPIIITH/Project-Descriptions/wiki/%5BExample%5D-English-to-Simple-Wiki) : [Saumitra, Vighnesh]
  - [Word embedding projection](https://github.com/NLPIIITH/Project-Descriptions/wiki/Multilingual-Word-Embeddings) : [Harsha, Vighnesh]
  - [Word Problem Solving](https://github.com/NLPIIITH/Project-Descriptions/wiki/Word-Problem-Solving) : [Saumitra, Rachna]
