@@ -21,7 +21,7 @@ Project List:
  - [Relation Classification/Extraction](https://github.com/NLPIIITH/Project-Descriptions/wiki/Relation-Classification) : [Karthik, Sriharsh]
  - [Sentiment analysis on social media data]() : [Harsha, Sriharsh]
  - [Text Simplification](https://github.com/NLPIIITH/Project-Descriptions/wiki/%5BExample%5D-English-to-Simple-Wiki) : [Saumitra, Vighnesh]
- - [Word embedding projection]() : [Harsha, Vighnesh]
+ - [Word embedding projection](https://github.com/NLPIIITH/Project-Descriptions/wiki/Multilingual-Word-Embeddings) : [Harsha, Vighnesh]
  - [Word Problem Solving](https://github.com/NLPIIITH/Project-Descriptions/wiki/Word-Problem-Solving) : [Saumitra, Rachna]
 
 ***
