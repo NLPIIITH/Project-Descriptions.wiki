@@ -7,7 +7,7 @@ Project List:
  - [Capturing Discriminative Features](https://github.com/NLPIIITH/Project-Descriptions/wiki/Capturing-Discriminative-Features) : [Karthik, Sriharsh]
  - [Characted Identification in Multi Party Dialogues](https://github.com/NLPIIITH/Project-Descriptions/wiki/Character-Identification-on-Multiparty-Dialogues) : [Saumitra]
  - [CQA duplicate detection]() : [Poojitha]
- - [Detecting Homographic Puns]() : [Harsha]
+ - [Detecting Homographic Puns](https://github.com/NLPIIITH/Project-Descriptions/wiki/Homographic-Puns) : [Harsha]
  - [Emoji Prediction](https://github.com/NLPIIITH/Project-Descriptions/wiki/Emoji-Prediction) : [Karthik]
  - [End to end Dialog Generation system](https://github.com/NLPIIITH/Project-Descriptions/wiki/End-to-End-Dialog-Generation-System) : [Saumitra, Sriharsh]
  - [Extractive Summarisation](https://github.com/NLPIIITH/Project-Descriptions/wiki/Extractive-Summarisation) : [Poojitha, Sriharsh]
