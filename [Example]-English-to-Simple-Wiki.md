@@ -1,7 +1,7 @@
 **Goal** : Given a paragraph/document in english wiki, 'translate' it into simple wiki - Should work even for docs out of wiki.
 
 **Methods/Variants** : Statistical MT Approach, Encoder-Decoder/WordEmbeddings Approach.
-**Datasets** : http://homepages.inf.ed.ac.uk/kwoodsen/wiki.html (Aligned data)
+**Datasets** : http://www.cs.pomona.edu/~dkauchak/simplification/ (Aligned data)
 
 ## Baselines
 * **Statistical MT Baseline** :
