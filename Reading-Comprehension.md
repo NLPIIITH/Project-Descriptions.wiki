@@ -24,3 +24,7 @@
 * **Similarity** - Memory net is a good logical conclusion. Triples could be stored or sentences even.
 * **Framenet** - Attention/MatchLSTM based on frame embeddings.
 * **Question Generation** - Seq2Seq model from Sentence to Question
+
+### Dataset
+https://rajpurkar.github.io/SQuAD-explorer/
+http://www.msmarco.org/
