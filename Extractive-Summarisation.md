@@ -13,4 +13,4 @@ Selecting phrases and sentences from a document to create a summary of the docum
  - Neural Networks to classify the sentences. 
 
 ### Datasets and Resources
-
+Survey -  https://pdfs.semanticscholar.org/7e30/d0c7aaaed7fa2d04fc8cc0fd3af8e24ca385.pdf
