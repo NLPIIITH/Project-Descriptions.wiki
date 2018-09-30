@@ -11,7 +11,7 @@ Given two tweets, predict whether they are paraphrases of each other
     * Cosine distance between sentence vectors
     * Word Mover's Distance between the two tweets
     * Wordnet based similarity between nouns of the tweets
-2. Combine these features into a feature vector. 
+2. Combine these features into a feature vector which represents the given pair of tweets. 
 3. Classify this feature vector using Naive Bayes to obtain the similarity score between tweets.
 4. Classify using a Multi Layer Perceptron.
 
