@@ -21,3 +21,6 @@ Given a tweet, predict the most likely emoji that was used along with it.
 1. Recurrent networks
 Train a simple single-layer RNN with softmax activation for classification.
 Use the embeddings obtained from the RNN model and see how they perform with MVPs.
+
+## Dataset
+https://github.com/fvancesco/Semeval2018-Task2-Emoji-Detection/blob/master/dataset/Semeval2018-Task2-EmojiPrediction.zip?raw=true
