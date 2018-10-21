@@ -49,3 +49,8 @@ To incorporate the benefits of multiple MT systems into one, so as to improve up
 * English-Hindi Corpora: 
 1. IIT-B Parallel Corpora: http://www.cfilt.iitb.ac.in/iitb_parallel/
 2. ILCI Parallel Corpora: Will be given later.
+* Pre-Processing Tools:
+1. English: Git clone the [Moses decoder repository](https://github.com/moses-smt/mosesdecoder), and you will find everything needed under the scripts/tokenizer section. 
+Refer [here](http://www.statmt.org/moses/?n=moses.baseline) for instructions on how to run the scripts. (Check out the Corpus Preparation section.) 
+2. Hindi: Git clone the [IndicNLP repository](https://github.com/anoopkunchukuttan/indic_nlp_library), and you will find everything needed under the src/indicnlp section. Make sure to first export the appropriate path variables. 
+Refer [here](https://anoopkunchukuttan.github.io/indic_nlp_library/) for instructions on how to run the scripts.
